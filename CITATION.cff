@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use Qualm, please cite it using these metadata."
+title: "Qualm: a second reader for ICU sepsis alarms"
+type: software
+authors:
+  - family-names: "Lu"
+    given-names: "Lucy"
+    website: "https://lucylu.org"
+date-released: 2026-12-13
+url: "https://huggingface.co/lucy143/gpt-oss-20b-sepsis-veto"
+repository-code: "https://github.com/lucyellu/halo/tree/work"
+license: Apache-2.0
+keywords:
+  - sepsis
+  - clinical alarms
+  - language models
+  - GRPO
+  - PhysioNet 2019
+references:
+  - type: article
+    title: "Early Prediction of Sepsis From Clinical Data: The PhysioNet/Computing in Cardiology Challenge 2019"
+    authors:
+      - family-names: "Reyna"
+        given-names: "Matthew A."
+    journal: "Critical Care Medicine"
+    year: 2020
+    doi: "10.1097/CCM.0000000000004145"
